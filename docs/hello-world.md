@@ -3,7 +3,7 @@
 Ejemplo mínimo de "Hola mundo" para comprobar que el repositorio está listo.
 
 ```bash
-echo "Hola mundo"
+echo -e "\033[35mHola mundo\033[0m"
 ```
 
 Salida esperada:
@@ -11,3 +11,7 @@ Salida esperada:
 ```
 Hola mundo
 ```
+
+Así se ve el saludo:
+
+<p style="color: purple; font-weight: bold;">Hola mundo</p>
